@@ -1,0 +1,6 @@
+{
+	"cSpell.words": ["blit", "flatnonzero", "gridworld", "surfarray"],
+	"[python]": {
+		"editor.formatOnSave": false
+	}
+}
